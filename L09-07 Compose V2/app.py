@@ -2,6 +2,8 @@ import time
 import redis
 from flask import Flask
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 cache = redis.Redis(host='redis', port=6379)
 
